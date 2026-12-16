@@ -25,7 +25,7 @@ OFAC_CSL_URL = "https://data.trade.gov/downloadable_consolidated_screening_list/
 OFAC_SDN_SOURCE = "Specially Designated Nationals (SDN) - Treasury Department"
 
 DEFAULT_UA = "secops-mcp-server/0.1.0 (+https://github.com/bergvictor/secops-mcp-server)"
-DEFAULT_SEC_UA = "secops-mcp-server bergvictor1999@gmail.com"
+DEFAULT_SEC_UA = "secops-mcp-server victor.berg@vimplement.com"
 
 KEV_TTL_SECONDS = 900
 OFAC_TTL_SECONDS = 1800

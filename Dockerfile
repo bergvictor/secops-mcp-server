@@ -1,5 +1,8 @@
 FROM python:3.12-slim
 
+LABEL io.modelcontextprotocol.server.name="io.github.bergvictor/secops-mcp-server" \
+      org.opencontainers.image.source="https://github.com/bergvictor/secops-mcp-server"
+
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
