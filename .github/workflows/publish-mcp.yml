@@ -34,9 +34,9 @@ jobs:
         run: |
           set -euo pipefail
           image="ghcr.io/bergvictor/secops-mcp-server"
-          docker build -t "${image}:${{ steps.meta.outputs.version }}" -t "${image}:latest" .
-          docker push "${image}:${{ steps.meta.outputs.version }}"
-          docker push "${image}:latest"
+          docker buildx build --platform linux/amd64 --provenance=false --sbom=false --push \
+            -t "${image}:${{ steps.meta.outputs.version }}" \
+            -t "${image}:latest" .
 
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
