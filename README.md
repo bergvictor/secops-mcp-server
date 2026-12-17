@@ -1,5 +1,7 @@
 # secops-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergvictor-secops-mcp-server-6cc34d4c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergvictor-secops-mcp-server-6cc34d4c)
+
 Standalone, MIT-licensed Model Context Protocol (MCP) server for querying five public cybersecurity and compliance data sources directly over `stdio`. No API keys are required for default operation.
 
 ## Tools
