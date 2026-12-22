@@ -17,6 +17,16 @@ All tools are read-only, return compact JSON, and clamp `limit` to `1..50` (defa
 - `check_domain_email_security` parses `MX` priorities and common mail providers (Google Workspace, Microsoft 365, Proofpoint, Mimecast, Proton Mail, Fastmail, Zoho Mail, Amazon SES/WorkMail, Cloudflare Email Routing, Barracuda, Cisco Secure Email, Broadcom), SPF `all` qualifiers, DMARC policy/`pct`/`rua`, and returns a `low`/`medium`/`high` spoofing-risk summary.
 - `screen_ofac_sanctions` filters strictly to `Specially Designated Nationals (SDN) - Treasury Department` and supports matching names, aliases, entity numbers, sanction programs, and exact or partial cryptocurrency wallet addresses.
 
+## Local `stdio` vs Hosted Scheduled Alerts & Bulk Pipelines
+
+Use this free MIT server for interactive Claude/Cursor lookups (`<=50` records per call). When you need hourly/daily schedules, persistent `onlyNew` deduplication, automatic CISA KEV cross-enrichment on NVD CVEs, NVD 120-day window clamping, bulk CSV/JSON exports, or Slack/Teams/PagerDuty routing without managing retries:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **Hosted Apify PPE Actors** | `$3–$6 / 1,000` (`$5/mo` free Apify credit, `$0` idle) | [CISA KEV & NIST NVD CVE 2.0 Scraper (`$4/1k`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Item 1.05 Cyber Breaches (`$6/1k`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email MX/SPF/DMARC Verifier (`$3/1k`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) |
+| **Ready-to-Import n8n Workflows** | Free (MIT JSON) | [Workflows #19 (SEC 8-K), #20 (CISA KEV PagerDuty/Slack) & #22 (OFAC KYC)](https://vimplement-tools.pages.dev/n8n-templates/) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire CISA KEV + SEC 8-K + OFAC alerts into Slack, Teams, Jira, PagerDuty, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops) |
+
 ## Installation
 
 Run directly with `uvx`:
@@ -109,8 +119,9 @@ python -m venv .venv
 ## Related Tools & Guides
 
 - Live browser checker (CISA KEV & NIST NVD CVE): [vimplement-tools.pages.dev/cve-kev-lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/)
-- Hosted SecOps & cyber threat APIs (Apify Actors with `onlyNew` deduplication and scheduled Slack/n8n alerts): [vimplement-tools.pages.dev/secops-cyber-threat-api](https://vimplement-tools.pages.dev/secops-cyber-threat-api/)
+- Hosted Apify Actors (`onlyNew` dedup, schedules, CSV/JSON & n8n/Slack): [CISA KEV & NVD CVE 2.0 (`$4/1k`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Cyber Breaches (`$6/1k`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email Verifier (`$3/1k`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) · [SecOps API Suite](https://vimplement-tools.pages.dev/secops-cyber-threat-api/)
 - Guide — CISA KEV & NIST NVD CVE 2.0 ransomware alert pipeline (Python & n8n): [vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n](https://vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n/)
 - Guide — CISA KEV & SEC 8-K Item 1.05 Slack alerts in n8n: [vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts](https://vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts/)
 - Guide — SEC Form 8-K Item 1.05 cyber breach webhook (Python & n8n): [vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook](https://vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook/)
 - Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=secops](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops)
+- Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
