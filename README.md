@@ -110,6 +110,7 @@ python -m venv .venv
 
 - Live browser checker (CISA KEV & NIST NVD CVE): [vimplement-tools.pages.dev/cve-kev-lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/)
 - Hosted SecOps & cyber threat APIs (Apify Actors with `onlyNew` deduplication and scheduled Slack/n8n alerts): [vimplement-tools.pages.dev/secops-cyber-threat-api](https://vimplement-tools.pages.dev/secops-cyber-threat-api/)
+- Guide — CISA KEV & NIST NVD CVE 2.0 ransomware alert pipeline (Python & n8n): [vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n](https://vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n/)
 - Guide — CISA KEV & SEC 8-K Item 1.05 Slack alerts in n8n: [vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts](https://vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts/)
 - Guide — SEC Form 8-K Item 1.05 cyber breach webhook (Python & n8n): [vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook](https://vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook/)
 - Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=secops](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops)
