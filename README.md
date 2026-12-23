@@ -23,9 +23,22 @@ Use this free MIT server for interactive Claude/Cursor lookups (`<=50` records p
 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
+| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`), [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **Hosted Apify PPE Actors** | `$3–$6 / 1,000` (`$5/mo` free Apify credit, `$0` idle) | [CISA KEV & NIST NVD CVE 2.0 Scraper (`$4/1k`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Item 1.05 Cyber Breaches (`$6/1k`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email MX/SPF/DMARC Verifier (`$3/1k`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) |
 | **Ready-to-Import n8n Workflows** | Free (MIT JSON) | [Workflows #19 (SEC 8-K), #20 (CISA KEV PagerDuty/Slack) & #22 (OFAC KYC)](https://vimplement-tools.pages.dev/n8n-templates/) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire CISA KEV + SEC 8-K + OFAC alerts into Slack, Teams, Jira, PagerDuty, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`, up to 100 CVEs), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`, up to 75 filings), and [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`, up to 100 hits) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
