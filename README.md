@@ -23,14 +23,14 @@ Use this free MIT server for interactive Claude/Cursor lookups (`<=50` records p
 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
-| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`), [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
-| **Hosted Apify PPE Actors** | `$3–$6 / 1,000` (`$5/mo` free Apify credit, `$0` idle) | [CISA KEV & NIST NVD CVE 2.0 Scraper (`$4/1k`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Item 1.05 Cyber Breaches (`$6/1k`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email MX/SPF/DMARC Verifier (`$3/1k`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) |
+| **Zero-Auth Instant Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | **15 live hosted tools** (Healthy on Glama & Official MCP Registry `v1.24.0`) at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) ([Quickstart](https://vimplement-tools.pages.dev/mcp-server/)) · **15 x402 endpoints** (OpenAPI 3.0.3): [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`), [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [OpenAPI 3.0.3](https://vimplement-tools.pages.dev/api/x402/openapi.json) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
+| **Hosted Apify PPE Actors** | `$1.50–$3 / 1,000` (Gold `-40%` · `$0.00005` start · `$5/mo` free credit, `$0` idle) | [CISA KEV & NIST NVD CVE 2.0 Scraper (`$2/1k`, Gold `$1.20`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Item 1.05 Cyber Breaches (`$3/1k`, Gold `$1.80`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email MX/SPF/DMARC Verifier (`$1.50/1k`, Gold `$0.90`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) |
 | **Ready-to-Import n8n Workflows** | Free (MIT JSON) | [Workflows #19 (SEC 8-K), #20 (CISA KEV PagerDuty/Slack) & #22 (OFAC KYC)](https://vimplement-tools.pages.dev/n8n-templates/) |
-| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire CISA KEV + SEC 8-K + OFAC alerts into Slack, Teams, Jira, PagerDuty, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops) |
+| **Done-For-You 48-Hour Automation Packages** | `$499–$1,499` fixed (`$299` single-pipeline starter, `$0` retainer) | [Done-For-You 48-Hour n8n / Slack / CRM Automation Packages](https://vimplement-tools.pages.dev/automation-packages/) · [SecOps quick setup (`$299`) for CISA KEV + SEC 8-K + OFAC alerts into Slack, Teams, Jira, PagerDuty, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops) |
 
-### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+### Zero-Auth Instant Remote MCP (`15` Live Tools) & x402 Base USDC Pay-Per-Call
 
-Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+Skip local `uvx`/Python installs by connecting directly to our hosted **15-tool Streamable HTTP Remote MCP** (Healthy on Glama & Official MCP Registry `v1.24.0`, zero API key required — see [MCP Server Quickstart](https://vimplement-tools.pages.dev/mcp-server/)):
 
 ```bash
 claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
@@ -38,7 +38,7 @@ claude mcp add --transport http vimplement-live https://vimplement-tools.pages.d
 
 Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
 
-For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`, up to 100 CVEs), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`, up to 75 filings), and [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`, up to 100 hits) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, **15 endpoints**, `$0.005–$0.01/call`, zero accounts or API keys): [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev) (`$0.005`, up to 100 CVEs), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k) (`$0.01`, up to 75 filings), and [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac) (`$0.005`, up to 100 hits) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/), [OpenAPI 3.0.3 Spec](https://vimplement-tools.pages.dev/api/x402/openapi.json), and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
@@ -132,9 +132,9 @@ python -m venv .venv
 ## Related Tools & Guides
 
 - Live browser checker (CISA KEV & NIST NVD CVE): [vimplement-tools.pages.dev/cve-kev-lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/)
-- Hosted Apify Actors (`onlyNew` dedup, schedules, CSV/JSON & n8n/Slack): [CISA KEV & NVD CVE 2.0 (`$4/1k`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Cyber Breaches (`$6/1k`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email Verifier (`$3/1k`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) · [SecOps API Suite](https://vimplement-tools.pages.dev/secops-cyber-threat-api/)
+- Hosted Apify Actors (`onlyNew` dedup, schedules, CSV/JSON & n8n/Slack; up to 40% off on Apify Gold): [CISA KEV & NVD CVE 2.0 (`$2/1k`, Gold `$1.20`)](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Cyber Breaches (`$3/1k`, Gold `$1.80`)](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email Verifier (`$1.50/1k`, Gold `$0.90`)](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) · [SecOps API Suite](https://vimplement-tools.pages.dev/secops-cyber-threat-api/)
 - Guide — CISA KEV & NIST NVD CVE 2.0 ransomware alert pipeline (Python & n8n): [vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n](https://vimplement-tools.pages.dev/guides/cisa-kev-nvd-cve-ransomware-alert-pipeline-python-n8n/)
 - Guide — CISA KEV & SEC 8-K Item 1.05 Slack alerts in n8n: [vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts](https://vimplement-tools.pages.dev/guides/sec-8k-cisa-kev-slack-alerts/)
 - Guide — SEC Form 8-K Item 1.05 cyber breach webhook (Python & n8n): [vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook](https://vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook/)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=secops](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops)
-- Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
+- Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`): [vimplement-tools.pages.dev/automation-packages](https://vimplement-tools.pages.dev/automation-packages/) · [SecOps single-pipeline setup (`$299`)](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops)
+- Zero-Auth 15-tool Remote MCP Quickstart & 22-tool hosted MCP toolkit (`v1.24.0` on Official MCP Registry & Glama): [vimplement-tools.pages.dev/mcp-server](https://vimplement-tools.pages.dev/mcp-server/) · [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
