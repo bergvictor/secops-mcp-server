@@ -1,5 +1,7 @@
 # secops-mcp-server
 
+[![secops-mcp MCP server](https://glama.ai/mcp/servers/bergvictor/secops-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/bergvictor/secops-mcp-server)
+
 Standalone, MIT-licensed Model Context Protocol (MCP) server for querying five public cybersecurity and compliance data sources directly over `stdio`. No API keys are required for default operation.
 
 ## Tools
@@ -138,3 +140,10 @@ python -m venv .venv
 - Guide — SEC Form 8-K Item 1.05 cyber breach webhook (Python & n8n): [vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook](https://vimplement-tools.pages.dev/guides/sec-form-8k-item-1-05-cyber-alert-webhook/)
 - Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`): [vimplement-tools.pages.dev/automation-packages](https://vimplement-tools.pages.dev/automation-packages/) · [SecOps single-pipeline setup (`$299`)](https://vimplement-tools.pages.dev/dfy-setup/?preset=secops)
 - Zero-Auth 15-tool Remote MCP Quickstart & 22-tool hosted MCP toolkit (`v1.24.0` on Official MCP Registry & Glama): [vimplement-tools.pages.dev/mcp-server](https://vimplement-tools.pages.dev/mcp-server/) · [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
+
+## Glama Listing & Online Inspector
+
+View the [secops-mcp listing on Glama](https://glama.ai/mcp/servers/bergvictor/secops-mcp-server) to:
+
+- browse the 5 read-only tool definitions and inspect the Grade A quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
