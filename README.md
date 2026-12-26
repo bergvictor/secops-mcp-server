@@ -4,6 +4,16 @@
 
 Standalone, MIT-licensed Model Context Protocol (MCP) server for querying five public cybersecurity and compliance data sources directly over `stdio`. No API keys are required for default operation.
 
+## Instant Hosted Cloud Access (Zero Local Setup)
+
+Skip local `uvx`/Python setup — query CISA KEV, SEC Form 8-K & OFAC sanctions directly over hosted MCP, pay per call in Base USDC with no API key, or run scheduled bulk SecOps alerts with Card/PayPal:
+
+| Access Mode | Pricing & Billing | Direct Live Endpoints |
+| --- | --- | --- |
+| **Free Preview Remote MCP** | **`$0`** (zero auth, zero install) | [`vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) — `15` zero-auth tools + `x402_bulk_data_query` |
+| **Pure Pay-Per-Call x402 MCP / REST** | **`$0.005–$0.01 / call`** (Base USDC, no API key) | [`vimplement-tools.pages.dev/api/x402/mcp`](https://vimplement-tools.pages.dev/api/x402/mcp) · [`vimplement-tools.pages.dev/x402/`](https://vimplement-tools.pages.dev/x402/) (25 PaidByBots-verified Base USDC endpoints incl. [`/api/x402/cve-kev`](https://vimplement-tools.pages.dev/api/x402/cve-kev), [`/api/x402/sec-8k`](https://vimplement-tools.pages.dev/api/x402/sec-8k), [`/api/x402/ofac`](https://vimplement-tools.pages.dev/api/x402/ofac)) |
+| **Managed Bulk API on Apify Store** | **`$1.50–$3 / 1k`** (`$1–$4/1k` suite, Card/PayPal live) | [CISA KEV & NVD CVE 2.0](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) · [SEC Form 8-K Cyber Breaches](https://apify.com/vimplement/sec-form-8k-material-events-api) · [B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) |
+
 ## Tools
 
 | Tool | Parameters | Official Source | Cache |
